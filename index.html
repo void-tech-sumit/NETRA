@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETRA-ROVER MONITORING SYSTEM</title>
     <link rel="stylesheet" href="./style.css">
-    <script src="./script.js" defer></script>
+   
 </head>
 <body>
     <header class="topbar">
@@ -50,12 +50,12 @@
                 </article>
                 <article class="Kpi-card">
                     <span>AVERAGE BATTERY</span>
-                    <h1 id="average-battery">Active</h1>
+                    <h1 id="average-battery">50%</h1>
                     <p>Fleet battery level</p>
                 </article>
                 <article class="Kpi-card">
                     <span>OPEN ALERTS</span>
-                    <h1 id="alert-count">1</h1>
+                    <h1 id="alert-count">3</h1>
                     <p>Requires attention</p>
                 </article>
                 <article class="Kpi-card">
@@ -64,7 +64,40 @@
                     <p>Total distance simulated</p>
                 </article>
             </section>
-         </main>
+<section id="dashboard" class="section-heading">
+				<div>
+					<h2>Fleet Overview</h2>
+					<p>Monitor all campus rover activities</p>
+				</div>
+				<span class="live-tag">LIVE MONITORING</span>
+			</section>
+			<section class="panel" id="fleet">
 
+				<div class="panel-title">
+					<div>
+						<h2>Fleet Management</h2>
+						<p>Campus rover information</p>
+					</div>
+					<input type="search" id="rover-search" placeholder="search rover ...">
+				</div>
+
+				<div class="table-cotainer">
+					<table>
+						<thead>
+							<tr>
+								<th>Rover ID</th>
+								<th>Zone</th>
+								<th>Status</th>
+								<th>Battery</th>
+								<th>temperature</th>
+							</tr>
+						</thead>
+						<tbody id="fleet-body">
+						</tbody>
+					</table>
+				</div>
+			</section>
+         </main>
+         <script src="./script.js"></script>
 </body>
 </html>

@@ -140,3 +140,102 @@ nav a:hover{
     font-size: 12px;
     line-height: 1.5;
 }
+/* ============= */
+.kpi-card:hover {
+	border-color: blue;
+	transform: translateY(-2px);
+}
+
+.section-heading {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 25px;
+}
+
+.section-heading h2 {
+	font-size: 26px;
+}
+
+.section-heading p {
+	color: #91a8c5;
+	margin-top: 8px;
+}
+
+.live-tag {
+	color: green;
+	background: purple;
+	padding: 9px 13px;
+	border-radius: 20px;
+	font-size: 11px;
+}
+
+.panel {
+	background: darkgrey;
+	border: 1px solid blue;
+	border-radius: 13px;
+	padding: 22px;
+	margin-bottom: 20px;
+	min-width: none;
+}
+
+.panel-title {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.panel-title h2,
+.panel h2 {
+	font-size: 17px;
+	margin-bottom: 7px;
+}
+
+.panel-title p,
+.panel p {
+	color: blueviolet;
+	font-size: 12px;
+}
+
+#rover-search {
+	background: darkgreen;
+	border: 1px solid #5e7de6;
+	color: white;
+	padding: 10px;
+	border-radius: 7px;
+	max-width: 200px;
+}
+
+#rover-search:hover {
+	border: 1px solid pink;
+	cursor: pointer;
+}
+
+.table-container {
+	width: 100%;
+	overflow-x: auto;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th,
+td {
+	padding: 15px 12px;
+	border-bottom: 1px solid #2a2a2a;
+	text-align: left;
+	font-size: 12px;
+}
+
+th {
+	color: #91a8c5;
+	letter-spacing: 1px;
+}
+
+td {
+	color: honeydew;
+}
